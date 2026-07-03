@@ -2,375 +2,309 @@
 <html lang="hy">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Gevorg & Lusine Wedding Invitation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        /* Общие стили и Единый Фон */
+        /* Сброс стилей */
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-        @font-face {
-                font-family: 'ArshaluyseArtU-Bold';
-                src: url('ArshaluyseArtU-Bold.ttf') format('truetype');
-                font-weight: normal;
-                font-style: normal;
-            }
 
-        @font-face {
+            @font-face {
+
                 font-family: 'CosiArm';
+
                 src: url('CosiArm.ttf') format('truetype');
+
                 font-weight: normal;
+
                 font-style: normal;
+
             }
 
-              body {
-
+        body {
             color: #ffffff;
-            /* Установка единого фона на всю страницу */
-            background: linear-gradient(rgba(0, 0, 0, 0.603), rgba(0, 0, 0, 0.75)), 
-            url("WhatsApp\ Image\ 2026-07-03\ at\ 16.53.42.jpeg") no-repeat center center fixed;
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)), 
+            url("WhatsApp Image 2026-07-03 at 16.53.42.jpeg") no-repeat center center fixed;
             background-size: cover;
-            line-height: 1.6;
+            line-height: 1.4;
             text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
         }
 
-        .container {
-            max-width: 600px;
+        .page-wrapper {
+            width: 100%;
+            max-width: 100vw;
             margin: 0 auto;
-            padding: 20px;
+            padding: 10px;
+            overflow-x: hidden;
         }
 
-        section {
-            padding: 60px 20px;
-            margin-bottom: 40px;
-            animation: fadeIn 1.5s ease-in-out;
-        }
-
-        h1, .names {
-            font-family: 'Great Vibes', cursive;
-            font-size: 3.5rem;
-            font-weight: 400;
+        .section-block {
+            padding: 15px 5px;
             margin-bottom: 10px;
-            letter-spacing: 2px;
+            width: 100%;
         }
 
-        .sub-title {
-            font-size:  3rem;
+        /* Уменьшенные адаптивные заголовки */
+        .main-header-text {
+            font-size: 6vw !important; 
             text-transform: uppercase;
-            letter-spacing: 5px;
-            margin-bottom: 20px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
             color: #ffffff;
+            line-height: 1.2;
+            word-wrap: break-word;
+             font-family: 'CosiArm', sans-serif;
         }
 
-         .sub- {
-            font-size:  3rem;
+        .sub-header-text {
+            font-size: 5.5vw !important; /* Уменьшено с 6.5vw */
             color: #ffffff;
-            margin-top: 80px;
+            margin-top: 15px;
             font-style: italic;
+            line-height: 1.2;
+            word-wrap: break-word;
         }
 
-        .divider {
-            width: 50px;
+        .custom-divider {
+            width: 40px;
             height: 1px;
             background-color: #d4af37;
-            margin: 20px auto;
+            margin: 15px auto;
         }
 
-        /* 1. Главная секция */
-        #hero {
-            height: 50vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-             font-family: 'CosiArm', sans-serif;
+        .date-display {
+            font-size: 0.95rem; /* Уменьшено с 1.1rem */
+            letter-spacing: 1px;
+            margin-top: 10px;
         }
 
-        .date-main {
-            font-size: 1.5rem;
-            letter-spacing: 3px;
-            margin-top: 20px;
-        }
-
-        /* 2. Секция приглашения */
-        #invitation-text p {
-            font-size: 1.5rem;
+        .invite-p {
+            font-size: 0.85rem; /* Уменьшено с 0.95rem */
             font-weight: 300;
-            max-width: 80%;
+            max-width: 90%;
             margin: 0 auto;
             font-style: italic;
         }
 
-        /* 3. Календарь */
-        .calendar-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 40%;
-            width: 800px;
-            height: 900px;
-            margin-left: -140px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 30px;
+        /* Компактный календарь */
+        .mobile-calendar-box {
+            background: rgba(255, 255, 255, 0.09);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 12px;
+            width: 100% !important;
+            max-width: 320px !important;
+            margin: 0 auto !important;
+            padding: 12px 8px !important;
+            float: none !important;
+            position: relative !important;
+            left: auto !important;
         }
 
-        .calendar-month {
-             font-family: 'CosiArm', sans-serif;
-            font-size: 2.2rem;
-             
+        .cal-m {
+            font-size: 1.2rem; /* Уменьшено с 1.4rem */
+            margin-bottom: 3px;
         }
 
-        .calendar-year {
-            font-size: 2rem;
-            margin-bottom: 15px;
-           
-
-        }
-
-            .transparent-select {
-        background-color: transparent;
-        color: #000000;                /* Делает текст чёрным */
-        padding: 8px 12px;
-        font-size: 16px;
-        border-radius: 4px;
-        width: 100%;
-        cursor: pointer;
-        
-        /* Убираем стандартную стрелку браузера, если хотите сделать свою */
-        /* appearance: none; */ 
-        }
-
-        /* Стили для выпадающих пунктов (работает в Chrome/Firefox) */
-        .transparent-select option {
-        background-color: rgba(255, 255, 255, 0.9); /* Полностью прозрачным выпадающий список делать не рекомендуется, иначе текст сольется с задним фоном сайта. Лучше использовать полупрозрачный белый */
-        color: #000000; /* Текст внутри выпадающего списка тоже чёрный */
-        }
-
-        .weekdays, .days {
-            display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            width: 100%;
-            font-size: 2rem;
-             margin-bottom: 15px;
-             
-        }
-
-        .weekdays {
-            font-weight: 600;
+        .cal-y {
+            font-size: 0.95rem; /* Уменьшено с 1.1rem */
             margin-bottom: 10px;
-            color: #d4af37;
-            
         }
 
-        .days span {
-            padding: 5px 0;
+        .week-grid, .day-grid {
+            display: grid !important;
+            grid-template-columns: repeat(7, 1fr) !important;
+            width: 100% !important;
+            font-size: 0.72rem !important; /* Уменьшено с 0.8rem для идеального входа букв */
+        }
+
+        .week-grid {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #d4af37;
+        }
+
+        .day-grid span {
+            padding: 4px 0;
             display: inline-block;
         }
 
-        .days .active {
-            background: none;
+        .day-grid .active {
             border: 1px dashed #d4af37;
             border-radius: 50%;
             color: #d4af37;
             font-weight: bold;
-            position: relative;
         }
 
-        /* 4. Программа дня */
-        .event-box {
-            margin-bottom: 40px;
+        /* Программа дня */
+        .program-card {
+            margin-bottom: 15px;
         }
 
-        .event-title {
-            font-size: 2rem;
-            letter-spacing: 2px;
+        .program-title {
+            font-size: 1.05rem; /* Уменьшено с 1.2rem */
+            letter-spacing: 1px;
             text-transform: uppercase;
             color: #d4af37;
-              font-family: 'CosiArm', sans-serif;
+             font-family: 'CosiArm', sans-serif;
         }
 
-        .time {
-            font-size: 2rem;
+        .program-time {
+            font-size: 1rem; /* Уменьшено с 1.4rem */
             font-weight: 600;
-            margin: 10px 0;
+            margin: 3px 0;
+            font-style: italic;
         }
 
-        .location {
-            font-size: 1.50rem;
-            font-weight: 300;
-            margin-bottom: 50px;
+        .program-loc {
+            font-size: 0.85rem; /* Уменьшено с 0.95rem */
+            margin-bottom: 8px;
         }
 
-        .btn-map {
+        .map-link-btn {
             display: inline-block;
-            padding: 10px 25px;
+            padding: 6px 14px;
             border: 1px solid #ffffff;
             color: #ffffff;
             text-decoration: none;
-            font-size: 0.8rem;
+            font-size: 0.65rem; /* Уменьшено */
             text-transform: uppercase;
-            letter-spacing: 2px;
-            border-radius: 20px;
-            transition: all 0.3s ease;
+            border-radius: 12px;
             background: rgba(255,255,255,0.05);
         }
 
-        .btn-map:hover {
-            background: #ffffff;
-            color: #000000;
+        /* Форма регистрации */
+        .form-title h3 {
+            font-size: 1.15rem; /* Уменьшено */
+            margin-bottom: 15px;
+             font-family: 'CosiArm', sans-serif;
         }
 
-
-
-
-        /* 5. RSVP Форма */
-
-        
-
-
-        .rsvp-form {
-             
-            padding: 40px 30px;
+        .form-body {
+            font-size: 0.8rem; /* Уменьшено с 0.9rem */
             text-align: left;
-            max-width: 1500px;
-            margin: 0 auto;
-            padding: 20px;
-      
         }
 
-
-        .rsvp-form h3 {
-         font-size: 2rem;
-         letter-spacing: 2px;
-        text-align: center;
-        color: #ffffff;
-         font-family: 'CosiArm', sans-serif;
-         margin-bottom: 50PX;
-            
-        }
-
-        .tablet{
-           font-size: 1.5rem;
-         letter-spacing: 2px;
-        text-align: center;
-        color: #ffffff;
-
-         margin-bottom: 50PX;  
-
-        }
-
-
-        .radio-group {
-            margin-bottom: 25px;
+        .radio-stack {
+            margin-bottom: 12px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
+            gap: 6px;
         }
 
-        .radio-label {
+        .radio-item {
             display: flex;
             align-items: center;
             cursor: pointer;
-            font-size: 1.1rem;
-            
-
-            
         }
 
-        .radio-label input {
-            margin-right: 12px;
-            accent-color: #d4af37;
+        .radio-item input {
+            margin-right: 8px;
         }
 
-        .input-field {
+        .input-element {
             width: 100%;
-            padding: 12px 0;
+            padding: 6px 4px;
             background: transparent;
             border: none;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
             color: #ffffff;
-            font-size: 1.1rem;
-            margin-bottom: 25px;
-            transition: border-color 0.3s;
+            font-size: 0.85rem; /* Уменьшено */
+            margin-bottom: 12px;
         }
 
-        .input-field:focus {
-            outline: none;
-            border-bottom-color: #d4af37;
+        select.input-element {
+            background-color: transparent;
+            color: #ffffff;
         }
 
-        .btn-submit {
+        select.input-element option {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        .submit-action-btn {
             width: 100%;
-            padding: 15px;
+            padding: 8px;
             background: transparent;
             border: 1px solid #d4af37;
             color: #d4af37;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.9rem;
+            font-size: 0.75rem;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            border-radius: 15px;
             cursor: pointer;
-            border-radius: 25px;
-            transition: all 0.3s ease;
-            margin-top: 10px;
         }
 
-        .btn-submit:hover {
-            background: #d4af37;
-            color: #000000;
+        /* Для больших экранов возвращаем читаемый размер */
+        @media (min-width: 450px) {
+            .main-header-text { font-size: 1.8rem !important; }
+            .sub-header-text { font-size: 1.5rem !important; }
+            .week-grid, .day-grid { font-size: 0.9rem !important; }
+            .mobile-calendar-box { max-width: 350px !important; }
+            .invite-p { font-size: 1rem; }
         }
 
-        /* Анимации */
+            /* Анимации */
+
         @keyframes fadeIn {
+
             from { opacity: 0; transform: translateY(20px); }
+
             to { opacity: 1; transform: translateY(0); }
+
         }
+
+
 
         /* Адаптивность для мобильных */
+
         @media (max-width: 400px) {
+
             .calendar-card {
+
                 width: 290px;
+
                 height: 290px;
+
                 padding: 15px;
-            }
-            .names {
-                font-size: 2.8rem;
+
             }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
+    <div class="page-wrapper">
         
-        <section id="hero">
-            <div class="sub-title">Մկրտության հրավեր</div>
-            <div class="sub-" >Համբարձումյաններ</div>
-            <div class="divider"></div>
-            <div class="date-main">18.08.2026</div>
+        <section class="section-block" id="hero">
+            <div class="main-header-text">Մկրտության հրավեր</div>
+            <div class="sub-header-text">Համբարձումյաններ</div>
+            <div class="custom-divider"></div>
+            <div class="date-display">18.08.2026</div>
         </section>
 
-        <section id="invitation-text">
-            <p>Սիրով հրավիրում ենք Ձեզ՝ կիսելու մեզ հետ մեր կյանքի կարևորագույն օրը։</p>
-            <div class="divider"></div>
+        <section class="section-block" id="invitation-text">
+            <p class="invite-p">Սիրով հրավիրում ենք Ձեզ՝ կիսելու մեզ հետ մեր կյանքի կարևորագույն օրը։</p>
+            <div class="custom-divider"></div>
         </section>
 
-        <section id="calendar">
-            <div class="calendar-card">
-                <div class="calendar-month">Օգոստոս</div>
-                <div class="calendar-year">2026</div>
+        <section class="section-block" id="calendar">
+            <div class="mobile-calendar-box">
+                <div class="cal-m">Օգոստոս</div>
+                <div class="cal-y">2026</div>
                 
-                <div class="weekdays">
+                <div class="week-grid">
                     <span>Երկ</span><span>Երք</span><span>Չոր</span><span>Հնգ</span><span>Ուրբ</span><span>Շբթ</span><span>Կիր</span>
                 </div>
-                <div class="days">
+                <div class="day-grid">
                     <span></span><span></span><span></span><span></span><span></span><span>1</span><span>2</span>
                     <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
                     <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span>
@@ -381,101 +315,82 @@
             </div>
         </section>
 
-        <section id="program">
-            <div class="event-box">
-                <div class="event-title">Մկրտության</div>
-                <div class="time">16:30</div>
-                <div class="location">Մուղնու Սուրբ Գևորգ</div>
-                <a href="https://yandex.com/maps/?ll=44.370884%2C40.314673&mode=routes&rtext=~40.315020%2C44.371641&rtt=comparison&ruri=~&z=19.64" class="btn-map">Քարտեզ</a>
+        <section class="section-block" id="program">
+            <div class="program-card">
+                <div class="program-title">Մկրտության</div>
+                <div class="program-time">16:30</div>
+                <div class="program-loc">Մուղնու Սուրբ Գևորգ</div>
+                <a href="https://yandex.com/maps/?ll=44.370884%2C40.314673&mode=routes&rtext=~40.315020%2C44.371641&rtt=comparison&ruri=~&z=19.64" class="map-link-btn">Քարտեզ</a>
             </div>
 
-            <div class="divider"></div>
+            <div class="custom-divider"></div>
 
-            <div class="event-box">
-                <div class="event-title">Ռեստորանային Համալիր</div>
-                <div class="time">18:00</div>
-                <div class="location">Wine Corner Ashtarak</div>
-                <a href="https://yandex.com/maps/org/wine_corner/139778273402/?ll=44.355975%2C40.284220&z=13" class="btn-map">Քարտեզ</a>
+            <div class="program-card">
+                <div class="program-title">Ռեստորանային Համալիր</div>
+                <div class="program-time">18:00</div>
+                <div class="program-loc">Wine Corner Ashtarak</div>
+                <a href="https://yandex.com/maps/org/wine_corner/139778273402/?ll=44.355975%2C40.284220&z=13" class="map-link-btn">Քարտեզ</a>
             </div>
         </section>
 
-      <div class="rsvp-section">
-            <div class="rsvp-form"> <h3>Հաստատել մասնակցությունը</h3> </div>
-            <div class="tablet">
-            <form action="https://formsubmit.co/yeghiazarianalisa@gmail.com" method="POST">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_subject" value="Նոր պատասխան մկրտության հրավերին">
-                
-                <div class="form-group">
-                    <label class="form-label">Անուն, Ազգանուն </label>
-                    <input type="text" name="Անուն Ազգանուն" class="input-field" placeholder="Անուն, Ազգանուն" required>
-                </div>
+        <div class="section-block">
+            <div class="form-title">
+                <h3>Հաստատել մասնակցությունը</h3> 
+            </div>
+            
+            <div class="form-body">
+                <form action="https://formsubmit.co/yeghiazarianalisa@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="Նոր պատասխան մկրտության հրավերին">
+                    
+                    <div class="form-group">
+                        <label>Անուն, Ազգանուն </label>
+                        <input type="text" name="Անուն Ազգանուն" class="input-element" placeholder="Անուն, Ազգանուն" required>
+                    </div>
 
-                <div class="form-group">
-                
-                <div class="radio-group">
-                    <label class="radio-label">
-                        <input type="radio" name="attendance" value="yes" checked> Գալիս եմ / Գալիս ենք
-                    </label>
-                    <label class="radio-label">
-                        <input type="radio" name="attendance" value="no"> Ցավոք, չեմ կարողանա
-                    </label>
-                </div>
-                </div>
+                    <div class="form-group">
+                        <div class="radio-stack">
+                            <label class="radio-item">
+                                <input type="radio" name="attendance" value="yes" checked> Գալիս եմ / Գալիս ենք
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="attendance" value="no"> Ցավոք, չեմ կարողանа
+                            </label>
+                        </div>
+                    </div>
 
-                <div class="event-box">
+                    <div class="form-group">
+                        <label><h4>Մեծերի քանակ</h4> </label>
+                        <select name="Մեծերի քանակը" class="input-element" required>
+                            <option value="" disabled selected>Ընտրեք</option>
+                            <option value="1">1 հոգի</option>
+                            <option value="2">2 հոգի</option>
+                            <option value="3">3 հոգի</option>
+                            <option value="4+">4 և ավելի</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><h4>Փոքրերի քանակ</h4> </label>
+                        <select name="Փոքրերի քանակը" class="input-element" required>
+                            <option value="" disabled selected>Ընտրեք</option>
+                            <option value="1">1 հոգի</option>
+                            <option value="2">2 հոգի</option>
+                            <option value="3">3 հոգի</option>
+                            <option value="4+">4 և ավելի</option>
+                        </select>
+                    </div>
                    
-                    <label class="form-label"><h4>Մեծերի քանակ</h4> </label>
-                    <select name="Հյուրերի քանակը" class="input-field" required>
-                         <div class="transparent-select"><option value="" disabled selected>Ընտրեք</option>
-                        <option value="1">1 հոգի</option>
-                        <option value="2">2 հոգի</option>
-                        <option value="3">3 հոգի</option>
-                        <option value="4+">4 և ավելի</option>
-                        </div>
-                    </select>
-                </div>
-                
+                    <div class="form-group">
+                        <label><h4>Մեկնաբանություն (ցանկության դեպքում)</h4></label>
+                        <input type="text" name="Մեկնաբանություն" class="input-element" placeholder="Ձեր մեկնաբանությունը">
+                    </div>
 
-
-                <div class="event-box">
-                    <label class="form-label"><h4>Փոքրերի քանակ</h4> </label>
-                    <select name="Հյուրերի քանակը" class="input-field" required>
-                        <div class="transparent-select"><option value="" disabled selected>Ընտրեք</option>
-                        <option value="1">1 հոգի</option>
-                        <option value="2">2 հոգի</option>
-                        <option value="3">3 հոգի</option>
-                        <option value="4+">4 և ավելի</option>
-                        </div>
-                    </select>
-                </div>
-               
-                
-
-
-
-                <div class="form-group">
-                    <label class="form-label"><h4>Մեկնաբանություն (ցանկության դեպքում)</h4></label><br>
-                    <input type="text" name="Մեկնաբանություն" class="input-field" placeholder="Ձեր մեկնաբանությունը">
-                </div>
-                 </div>
-
-                 <button type="submit" class="btn-submit">Ուղարկել</button>
-                
-            </form>
+                    <button type="submit" class="submit-action-btn">Ուղարկել</button>
+                </form>
             </div>
         </div>
-
     </div>
-<footer>
-  <br>
-  <br>
-  <br>
-  <br>
-  <br>
-  <br>
 
-</footer>
 </body>
 </html>
-
